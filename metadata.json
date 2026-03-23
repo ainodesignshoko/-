@@ -1,0 +1,5 @@
+{
+  "name": "インスタ・プロフィール・プレビュー",
+  "description": "Instagramのプロフィール画面をプレビュー・編集できるツールです。変更を適用する前に見た目を確認できます。",
+  "requestFramePermissions": []
+}
